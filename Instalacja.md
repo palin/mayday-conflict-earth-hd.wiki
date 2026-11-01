@@ -1,4 +1,4 @@
-# Mayday HD v1.0 – instalacja od zera (Windows 10/11)
+# Mayday HD v1.0.1 – instalacja od zera (Windows 10/11)
 
 Ten poradnik prowadzi od zera do zainstalowanego Mayday HD 1.0 na Windows 10 lub 11. Całość zajmuje około 20 minut.
 
@@ -8,7 +8,7 @@ Ten poradnik prowadzi od zera do zainstalowanego Mayday HD 1.0 na Windows 10 lub
 - **Windows 10 lub 11, 64-bitowy**, oraz konto z prawami administratora.
 - **Program do montowania obrazów**, jeśli instalujesz z obrazu, najlepiej DAEMON Tools Lite (wersja darmowa). Nie używaj WinCDEmu ani wbudowanego w Windows montowania – nie udostępniają grze ścieżek z muzyką.
 - **otvdm (winevdm)**: darmowy program, który pozwala uruchamiać 16-bitowe programy instalacyjne z lat 90. Szczegóły w kroku 1.
-- **Patcher Mayday HD**: plik `MaydayHD_1.0.zip`.
+- **Patcher Mayday HD**: plik `MaydayHD_1.0.1.zip`.
 
 Gra po instalacji nadal sprawdza płytę, więc obraz (albo płyta) musi być zamontowany przy każdym uruchomieniu gry.
 
@@ -71,8 +71,8 @@ Jeśli suma `Mayday.exe` lub `mayday.art` się nie zgadza, to nie jest czysta po
 
 ## Krok 5: zainstaluj Mayday HD 1.0
 
-1. Rozpakuj `MaydayHD_1.0.zip` i skopiuj `MaydayHD_1.0.exe` do folderu gry (obok `Mayday.exe`). Wtedy patcher sam znajdzie grę.
-2. Uruchom `MaydayHD_1.0.exe`. Windows pokaże niebieskie okno „system Windows ochronił ten komputer”, bo plik pochodzi z internetu i nie ma podpisu cyfrowego. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
+1. Rozpakuj `MaydayHD_1.0.1.zip` i skopiuj `MaydayHD_1.0.1.exe` do folderu gry (obok `Mayday.exe`). Wtedy patcher sam znajdzie grę.
+2. Uruchom `MaydayHD_1.0.1.exe`. Windows pokaże niebieskie okno „system Windows ochronił ten komputer”, bo plik pochodzi z internetu i nie ma podpisu cyfrowego. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
 3. Sprawdź, czy w polu **Folder gry** jest folder z `Mayday.exe`. Jeśli nie, kliknij **Wybierz…** i wskaż go.
 4. Status powinien brzmieć: **„✓ Polska wersja 1.1p – oryginalne pliki. Patch nie jest zainstalowany.”**
 5. Intro jest domyślnie wyłączone. Jeśli chcesz je oglądać przy każdym starcie, zaznacz **Odtwarzaj intro przy starcie** – patcher ustawi wtedy dla `Intro.exe` tryb 256 kolorów.
