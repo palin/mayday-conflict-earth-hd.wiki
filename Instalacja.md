@@ -76,7 +76,7 @@ Jeśli suma `Mayday.exe` lub `mayday.art` się nie zgadza, to nie jest czysta po
 3. Sprawdź, czy w polu **Folder gry** jest folder z `Mayday.exe`. Jeśli nie, kliknij **Wybierz…** i wskaż go.
 4. Status powinien brzmieć: **„✓ Polska wersja 1.1p – oryginalne pliki. Patch nie jest zainstalowany.”**
 5. Intro jest domyślnie wyłączone. Jeśli chcesz je oglądać przy każdym starcie, zaznacz **Odtwarzaj intro przy starcie** – patcher ustawi wtedy dla `Intro.exe` tryb 256 kolorów.
-6. Kliknij **Zainstaluj patch** (płyta musi być zamontowana). Gdy Windows zapyta o uprawnienia administratora dla instalacji kodeka filmów, kliknij Tak, a potem poczekaj na komunikat „Mayday HD 1.0 został zainstalowany”.
+6. Kliknij **Zainstaluj patch** (płyta musi być zamontowana). Gdy Windows zapyta o uprawnienia administratora dla instalacji kodeka filmów, kliknij Tak, a potem poczekaj na komunikat „Mayday HD x.y.z został zainstalowany”.
 
 Patcher instaluje wszystkie poprawki naraz oraz cnc-ddraw, bez którego gra na Windows 10/11 nie startuje. Oryginalne pliki zapisuje w folderze `MaydayHD_backup`, a **Przywróć oryginał** w każdej chwili je przywraca.
 
