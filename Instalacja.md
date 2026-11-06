@@ -1,6 +1,6 @@
-# Mayday HD v1.0.1 – instalacja od zera (Windows 10/11)
+# Mayday HD – instalacja od zera (Windows 10/11)
 
-Ten poradnik prowadzi od zera do zainstalowanego Mayday HD 1.0 na Windows 10 lub 11. Całość zajmuje około 20 minut.
+Ten poradnik prowadzi od zera do zainstalowanego najnowszego patcha Mayday HD na Windows 10 lub 11. Całość zajmuje około 20 minut.
 
 ## Czego potrzebujesz
 
@@ -8,7 +8,7 @@ Ten poradnik prowadzi od zera do zainstalowanego Mayday HD 1.0 na Windows 10 lub
 - **Windows 10 lub 11, 64-bitowy**, oraz konto z prawami administratora.
 - **Program do montowania obrazów**, jeśli instalujesz z obrazu, najlepiej DAEMON Tools Lite (wersja darmowa). Nie używaj WinCDEmu ani wbudowanego w Windows montowania – nie udostępniają grze ścieżek z muzyką.
 - **otvdm (winevdm)**: darmowy program, który pozwala uruchamiać 16-bitowe programy instalacyjne z lat 90. Szczegóły w kroku 1.
-- **Patcher Mayday HD**: plik `MaydayHD_1.0.1.zip`.
+- **Patcher Mayday HD**: najnowszy plik `MaydayHD_x.y.z.zip` (wybierz najnowszą wersję) z [Releases](https://github.com/palin/mayday-conflict-earth-hd/releases).
 
 Gra po instalacji nadal sprawdza płytę, więc obraz (albo płyta) musi być zamontowany przy każdym uruchomieniu gry.
 
@@ -69,10 +69,10 @@ Get-FileHash .\Mayday.exe, .\mayday.art, .\Intro.exe | Format-Table Hash, Path
 
 Jeśli suma `Mayday.exe` lub `mayday.art` się nie zgadza, to nie jest czysta polska wersja 1.1p i patcher jej nie przyjmie.
 
-## Krok 5: zainstaluj Mayday HD 1.0
+## Krok 5: zainstaluj Mayday HD
 
-1. Rozpakuj `MaydayHD_1.0.1.zip` i skopiuj `MaydayHD_1.0.1.exe` do folderu gry (obok `Mayday.exe`). Wtedy patcher sam znajdzie grę.
-2. Uruchom `MaydayHD_1.0.1.exe`. Windows pokaże niebieskie okno „system Windows ochronił ten komputer”, bo plik pochodzi z internetu i nie ma podpisu cyfrowego. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
+1. Rozpakuj `MaydayHD_x.y.z.zip` i skopiuj `MaydayHD_x.y.z.exe` do folderu gry (obok `Mayday.exe`). Wtedy patcher sam znajdzie grę.
+2. Uruchom `MaydayHD_x.y.z.exe`. Windows pokaże niebieskie okno „system Windows ochronił ten komputer”, bo plik pochodzi z internetu i nie ma podpisu cyfrowego. Kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
 3. Sprawdź, czy w polu **Folder gry** jest folder z `Mayday.exe`. Jeśli nie, kliknij **Wybierz…** i wskaż go.
 4. Status powinien brzmieć: **„✓ Polska wersja 1.1p – oryginalne pliki. Patch nie jest zainstalowany.”**
 5. Intro jest domyślnie wyłączone. Jeśli chcesz je oglądać przy każdym starcie, zaznacz **Odtwarzaj intro przy starcie** – patcher ustawi wtedy dla `Intro.exe` tryb 256 kolorów.
@@ -117,7 +117,7 @@ Filmy w intro i w odprawach misji są zapisane starym kodekiem Power!Video (PVEZ
 | Filmy (intro, odprawy misji) się nie odtwarzają | Brakuje kodeka wideo PVEZ – zamontuj płytę, uruchom patcher i kliknij \*\*Zainstaluj kodek filmów\*\* (sekcja „Filmy w grze i w intro”). |
 | Windows ostrzega przed patcherem | Kliknij **Więcej informacji → Uruchom mimo to**. Sumę kontrolną pliku podaje `SHA256.txt` w archiwum. |
 
-Aby usunąć patch, uruchom `MaydayHD_1.0.exe` i kliknij **Przywróć oryginał**. cnc-ddraw zostaje, bo bez niego gra na Windows 10/11 nie działa.
+Aby usunąć patch, uruchom `MaydayHD_x.y.z.exe` i kliknij **Przywróć oryginał**. cnc-ddraw zostaje, bo bez niego gra na Windows 10/11 nie działa.
 
 ## Źródła
 
