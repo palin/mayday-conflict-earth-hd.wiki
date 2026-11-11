@@ -27,7 +27,7 @@ otvdm odinstalujesz, uruchamiając `uninstall.reg` z tego samego folderu. Jeśli
 - **Płyta CD:** włóż ją do napędu. Jeśli Windows sam otworzy menu płyty (autostart), zamknij je – nie używamy go.
 - **Obraz MDF+MDS lub CUE+BIN:** otwórz w programie do obrazów (np. DAEMON Tools Lite) plik `.mds` albo `.cue` – nie `.mdf`/`.bin`. Pliki z pary muszą leżeć w tym samym folderze.
 
-Otwórz **Ten komputer** i zapisz literę nowego napędu z grą, np. `F:`. Będzie potrzebna w kroku 3. Instalator zapisuje tę literę w pliku install.ini gry, więc później obraz trzeba montować zawsze pod tą samą literą.
+Otwórz **Mój komputer** i zapisz literę nowego napędu z grą, np. `F:`. Będzie potrzebna w kroku 3. Instalator zapisuje tę literę w pliku install.ini gry, więc później obraz trzeba montować zawsze pod tą samą literą.
 
 Nie uruchamiaj `MDStart.exe` z płyty. Ten program startowy na Windows 10/11 kończy się błędem „Interrupt 0D #GP” i nie jest potrzebny.
 
@@ -38,10 +38,15 @@ Instalator musi działać z prawami administratora. Uruchomiony zwyczajnie z Eks
 1. Kliknij prawym przyciskiem **Start** i wybierz **Terminal (Administrator)** albo **Windows PowerShell (Administrator)**. Potwierdź pytanie o uprawnienia.
 2. Wpisz poniższe polecenia, zamieniając `F:` na literę napędu z kroku 2:
 
+a) najpierw zmień katalog roboczy na napęd cd: 
    ```powershell
    Set-Location F:\
+   ```
+b) następnie uruchom program instalacyjny
+   ```powershell
    .\SETUP.EXE
    ```
+
 3. W instalatorze wybierz **instalację maksymalną (pełną)**, nie minimalną. Przy minimalnej część danych zostaje na płycie, a patcher potrzebuje kompletnej gry na dysku.
 4. Jako folder docelowy wybierz miejsce **poza** `C:\Program Files`, np. `C:\Gry\Mayday`. W „Program Files” Windows blokuje zapis do plików gry i patcher by ich nie zmienił.
 5. Gdy instalator zaproponuje **Power!Video**, kliknij **Anuluj**. To stary kodek wideo, który nie jest potrzebny.
